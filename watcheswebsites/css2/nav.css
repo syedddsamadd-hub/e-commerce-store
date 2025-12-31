@@ -2,6 +2,10 @@ body{
     background: linear-gradient(135deg, #d7e1ec, #ffffff);
     /* background-color: #0f172a; */
     /* background-color:  #2e51a3; */
+    overflow-x: hidden;
+}
+::-webkit-scrollbar{
+    display: none;
 }
 .navbar{
     position: fixed;
