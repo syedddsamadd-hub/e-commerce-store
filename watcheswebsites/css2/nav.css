@@ -1,0 +1,37 @@
+body{
+    background: linear-gradient(135deg, #d7e1ec, #ffffff);
+    /* background-color: #0f172a; */
+    /* background-color:  #2e51a3; */
+}
+.navbar{
+    position: fixed;
+    top: 0;
+    z-index: 1;
+    width: 100vw;
+   background-color: #0f172a;
+       }
+       .navbar-brand{
+        font-family: 'Courier New', Courier, monospace;
+        text-shadow: 3px 6px 4px #fff;
+       }
+       #select-opt{
+        border-radius: 5px !important;
+        background-color: #0f172a;
+        color: #fff;
+        font-size: 18px  !important;
+        text-transform: capitalize !important;
+        width: auto;
+       }
+       .nav-item{
+        font-size: 20px;
+        margin: 0 3px;
+        font-weight: 500;
+       }
+       .nav-link{
+        text-transform: capitalize;
+       }
+       .nav-link:hover{
+        color: lightblue !important;
+
+       }
+    

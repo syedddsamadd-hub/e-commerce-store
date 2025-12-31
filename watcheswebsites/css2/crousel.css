@@ -1,0 +1,42 @@
+.carousel-card {
+    flex: 1 0 25%;     
+    max-width: 25%;
+    padding: 12px;
+    height: 320px;
+  }
+  .card{
+    border-radius:  100px 100px 0 0 !important;
+    /* background-color: aliceblue; */
+    border: none;
+  }
+  .card-custom {
+    height: 200px;
+    padding: 12px;
+    border-radius: 10px;
+  }
+
+  .img {
+    width: 100% !important;
+    height: 200px !important;
+    border-radius: 100px 100px 0 0 !important;
+    object-fit: cover;
+  }
+
+  .stars {
+    color: gold;
+    font-size: 16px;
+    margin-top: 5px;
+  }
+  @media (max-width: 992px) {
+    .carousel-card {
+      flex: 1 0 50%;   /* 2 cards */
+      max-width: 50%;
+    }
+  }
+
+  @media (max-width: 780px) {
+    .carousel-card {
+      flex: 1 0 100%;  /* 1 card */
+      max-width: 100%;
+    }
+  }
